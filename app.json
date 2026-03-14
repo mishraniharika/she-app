@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "she",
+    "slug": "she",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#b5657a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.niharika.she"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#b5657a"
+      },
+      "package": "com.niharika.she"
+    },
+    "plugins": [
+      "expo-sharing",
+      "@react-native-google-signin/google-signin",
+      "expo-web-browser"
+    ]
+  }
+}
